@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-04",
+  "sessionId": "day3",
+  "sessionName": "Day 3 — LOWER A",
+  "week": 1,
+  "exercises": [
+    {
+      "exerciseId": "bulgarian_split_squat",
+      "sets": [
+        {
+          "kg": 24,
+          "reps": 10
+        },
+        {
+          "kg": 24,
+          "reps": 10
+        },
+        {
+          "kg": 24,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "leg_extension",
+      "sets": [
+        {
+          "kg": 75,
+          "reps": 10
+        },
+        {
+          "kg": 85,
+          "reps": 10
+        },
+        {
+          "kg": 95,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": [
+        {
+          "kg": 67.5,
+          "reps": 12
+        },
+        {
+          "kg": 75,
+          "reps": 12
+        },
+        {
+          "kg": 82.5,
+          "reps": 9
+        }
+      ]
+    },
+    {
+      "exerciseId": "standing_calf_raise",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 15
+        },
+        {
+          "kg": 35,
+          "reps": 15
+        },
+        {
+          "kg": 40,
+          "reps": 15
+        },
+        {
+          "kg": 45,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "rkc_plank",
+      "sets": [
+        {
+          "kg": 1,
+          "reps": 60
+        },
+        {
+          "kg": 1,
+          "reps": 60
+        },
+        {
+          "kg": 1,
+          "reps": 60
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_064",
+      "sets": [
+        {
+          "kg": 35,
+          "reps": 10
+        },
+        {
+          "kg": 45,
+          "reps": 10
+        },
+        {
+          "kg": 55,
+          "reps": 10
+        },
+        {
+          "kg": 65,
+          "reps": 10
+        },
+        {
+          "kg": 70,
+          "reps": 10
+        }
+      ]
+    }
+  ]
+}
