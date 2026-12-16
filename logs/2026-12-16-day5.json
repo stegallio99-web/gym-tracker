@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-16",
+  "sessionId": "day5",
+  "sessionName": "Day 5 — LOWER B",
+  "week": 1,
+  "exercises": [
+    {
+      "exerciseId": "rdl_barbell",
+      "sets": [
+        {
+          "kg": 45,
+          "reps": 6
+        },
+        {
+          "kg": 45,
+          "reps": 13
+        },
+        {
+          "kg": 47.5,
+          "reps": 11
+        },
+        {
+          "kg": 50,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "barbell_hip_thrust",
+      "sets": [
+        {
+          "kg": 50,
+          "reps": 10
+        },
+        {
+          "kg": 55,
+          "reps": 11
+        },
+        {
+          "kg": 55,
+          "reps": 11
+        }
+      ]
+    },
+    {
+      "exerciseId": "nordic_hamstring_curl",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 30,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "seated_calf_raise",
+      "sets": [
+        {
+          "kg": 22.5,
+          "reps": 15
+        },
+        {
+          "kg": 22.5,
+          "reps": 15
+        },
+        {
+          "kg": 22.5,
+          "reps": 15
+        },
+        {
+          "kg": 22.5,
+          "reps": 15
+        }
+      ]
+    }
+  ]
+}
