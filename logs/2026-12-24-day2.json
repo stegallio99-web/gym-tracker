@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-24",
+  "sessionId": "day2",
+  "sessionName": "Day 2 — PULL",
+  "week": 1,
+  "exercises": [
+    {
+      "exerciseId": "lat_pulldown_wide",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 10
+        },
+        {
+          "kg": 55,
+          "reps": 10
+        },
+        {
+          "kg": 55,
+          "reps": 10
+        },
+        {
+          "kg": 55,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "lat_pulldown_neutral",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 10
+        },
+        {
+          "kg": 55,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "dumbbell_pullover",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 30,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "cable_face_pull",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 15
+        },
+        {
+          "kg": 40,
+          "reps": 15
+        },
+        {
+          "kg": 45,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": [
+        {
+          "kg": 14,
+          "reps": 10
+        },
+        {
+          "kg": 14,
+          "reps": 9
+        },
+        {
+          "kg": 12,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": [
+        {
+          "kg": 15,
+          "reps": 30
+        },
+        {
+          "kg": 20,
+          "reps": 30
+        },
+        {
+          "kg": 20,
+          "reps": 30
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_045",
+      "sets": [
+        {
+          "kg": 20,
+          "reps": 10
+        },
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 40,
+          "reps": 6
+        },
+        {
+          "kg": 40,
+          "reps": 8
+        }
+      ]
+    }
+  ]
+}
