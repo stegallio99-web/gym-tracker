@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "sessionId": "day4",
+  "sessionName": "Day 4 — UPPER",
+  "week": 1,
+  "exercises": [
+    {
+      "exerciseId": "incline_db_press",
+      "sets": [
+        {
+          "kg": 26,
+          "reps": 12
+        },
+        {
+          "kg": 28,
+          "reps": 10
+        },
+        {
+          "kg": 28,
+          "reps": 10
+        },
+        {
+          "kg": 28,
+          "reps": 9
+        }
+      ]
+    },
+    {
+      "exerciseId": "barbell_row",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 25,
+          "reps": 10
+        },
+        {
+          "kg": 27.5,
+          "reps": 10
+        },
+        {
+          "kg": 27.5,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": [
+        {
+          "kg": 34,
+          "reps": 10
+        },
+        {
+          "kg": 36,
+          "reps": 10
+        },
+        {
+          "kg": 36,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "db_lateral_raise",
+      "sets": [
+        {
+          "kg": 12,
+          "reps": 15
+        },
+        {
+          "kg": 12,
+          "reps": 15
+        },
+        {
+          "kg": 12,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_048",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 15
+        },
+        {
+          "kg": 40,
+          "reps": 15
+        },
+        {
+          "kg": 40,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_006",
+      "sets": [
+        {
+          "kg": 6.25,
+          "reps": 15
+        },
+        {
+          "kg": 7.5,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_042",
+      "sets": [
+        {
+          "kg": 12,
+          "reps": 10
+        },
+        {
+          "kg": 12,
+          "reps": 10
+        },
+        {
+          "kg": 14,
+          "reps": 10
+        }
+      ]
+    }
+  ]
+}
