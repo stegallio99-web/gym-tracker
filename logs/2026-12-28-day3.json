@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-28",
+  "sessionId": "day3",
+  "sessionName": "Day 3 — LOWER A",
+  "week": 1,
+  "exercises": [
+    {
+      "exerciseId": "bulgarian_split_squat",
+      "sets": [
+        {
+          "kg": 24,
+          "reps": 10
+        },
+        {
+          "kg": 24,
+          "reps": 10
+        },
+        {
+          "kg": 24,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "leg_extension",
+      "sets": [
+        {
+          "kg": 79,
+          "reps": 12
+        },
+        {
+          "kg": 93,
+          "reps": 12
+        },
+        {
+          "kg": 100,
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": [
+        {
+          "kg": 70,
+          "reps": 10
+        },
+        {
+          "kg": 75,
+          "reps": 10
+        },
+        {
+          "kg": 80,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "standing_calf_raise",
+      "sets": [
+        {
+          "kg": 20,
+          "reps": 15
+        },
+        {
+          "kg": 25,
+          "reps": 16
+        },
+        {
+          "kg": 35,
+          "reps": 15
+        },
+        {
+          "kg": 35,
+          "reps": 15
+        },
+        {
+          "kg": 35,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "rkc_plank",
+      "sets": [
+        {
+          "kg": 1,
+          "reps": 60
+        },
+        {
+          "kg": 1,
+          "reps": 60
+        },
+        {
+          "kg": 1,
+          "reps": 60
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_064",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 10
+        },
+        {
+          "kg": 40,
+          "reps": 10
+        },
+        {
+          "kg": 40,
+          "reps": 10
+        },
+        {
+          "kg": 40,
+          "reps": 10
+        },
+        {
+          "kg": 40,
+          "reps": 10
+        }
+      ]
+    }
+  ]
+}
