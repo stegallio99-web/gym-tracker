@@ -1,0 +1,143 @@
+{
+  "date": "2027-01-02",
+  "sessionId": "day1",
+  "sessionName": "Day 1 — PUSH",
+  "week": 1,
+  "exercises": [
+    {
+      "exerciseId": "bench_press_barbell",
+      "sets": [
+        {
+          "kg": 20,
+          "reps": 8
+        },
+        {
+          "kg": 22.5,
+          "reps": 7
+        },
+        {
+          "kg": 22.5,
+          "reps": 8
+        },
+        {
+          "kg": 22.5,
+          "reps": 7
+        },
+        {
+          "kg": 22.5,
+          "reps": 7
+        }
+      ]
+    },
+    {
+      "exerciseId": "seated_db_shoulder_press",
+      "sets": [
+        {
+          "kg": 22,
+          "reps": 7
+        },
+        {
+          "kg": 22,
+          "reps": 7
+        },
+        {
+          "kg": 22,
+          "reps": 7
+        }
+      ]
+    },
+    {
+      "exerciseId": "overhead_tricep_ext_ez",
+      "sets": [
+        {
+          "kg": 10,
+          "reps": 10
+        },
+        {
+          "kg": 11.25,
+          "reps": 10
+        },
+        {
+          "kg": 11.25,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "cable_lateral_raise",
+      "sets": [
+        {
+          "kg": 6.25,
+          "reps": 10
+        },
+        {
+          "kg": 5,
+          "reps": 10
+        },
+        {
+          "kg": 5,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "exerciseId": "tricep_rope_pushdown",
+      "sets": [
+        {
+          "kg": 35,
+          "reps": 15
+        },
+        {
+          "kg": 35,
+          "reps": 15
+        },
+        {
+          "kg": 35,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "hanging_knee_raise",
+      "sets": [
+        {
+          "kg": 0,
+          "reps": 15
+        },
+        {
+          "kg": 0,
+          "reps": 15
+        },
+        {
+          "kg": 0,
+          "reps": 15
+        },
+        {
+          "kg": 0,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "exerciseId": "cat_006",
+      "sets": [
+        {
+          "kg": 10,
+          "reps": 12
+        },
+        {
+          "kg": 10,
+          "reps": 12
+        },
+        {
+          "kg": 10,
+          "reps": 12
+        },
+        {
+          "kg": 12.5,
+          "reps": 10
+        }
+      ]
+    }
+  ]
+}
